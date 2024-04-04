@@ -11,4 +11,5 @@ sua operação.
 |Cliente|Usuário da máquina de vender bilhetes.|
 
 ## 1.2 Diagrama dos Casos de Uso
-![Uploading Captura de tela 2024-04-03 221551.png…]()
+
+![Captura de tela 2024-04-03 221551](https://github.com/annaplima/GMUD_Ticket_Machine/assets/82329998/9cc2d564-17a2-474a-bcff-598b98d92b3c)
