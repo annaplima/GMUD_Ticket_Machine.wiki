@@ -4,7 +4,7 @@ um bilhete quando um cliente insere a quantia correta para pagar a passagem. As
 máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda 
 sua operação.
 
-## 1.1Catálogo dos Atores
+## 1.1 Catálogo dos Atores
 
 |**Ator**|**Deescrição**|
 |--------|--------------|
