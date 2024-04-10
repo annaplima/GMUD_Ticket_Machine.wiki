@@ -110,8 +110,8 @@ sua operação.
 ### 1.4.1 Tela principal
 ![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/202b56ac-49c9-4cb9-8f9e-a77962bf0ffe)
 
-# 2.1 Projeto Orientado a Objetos
-## Diagrama de Classe Principal
+# 2. Projeto Orientado a Objetos
+## 2.1 Diagrama de Classe Principal
 ![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/0a67852b-6403-4d8b-9820-021d292852c6)
 
 # 2.2 Diagrama de Classes de interação
