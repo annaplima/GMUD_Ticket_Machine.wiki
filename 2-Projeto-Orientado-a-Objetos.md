@@ -2,7 +2,7 @@
 ## Diagrama de Classe Principal
 ![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/0a67852b-6403-4d8b-9820-021d292852c6)
 
-## 2.2 Diagrama de Classes de interação
+# 2.2 Diagrama de Classes de interação
 ![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/602fb2b9-10ef-4e50-a463-0ab12f110955)
 
 # 2.3 Diagrama de Sequencia - Inserir dinheiro
