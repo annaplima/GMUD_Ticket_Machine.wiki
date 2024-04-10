@@ -102,6 +102,10 @@ sua operação.
 |-|3. O Sistema zera o valor do saldo.|
 |-|3. O sistema informa o saldo atual. Caso de Uso é encerrado|
 
+## 1.4 Protótipos
+### 1.4.1 Tela principal
+![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/202b56ac-49c9-4cb9-8f9e-a77962bf0ffe)
+
 
 
 
