@@ -80,7 +80,7 @@ sua operação.
 |-|2. Volta ao passo 3 do Fluxo Principal.|
 
 
-### 1.3.2 CSU03 – Solicitar troco
+### 1.3.3 CSU03 – Solicitar troco
 
 |**Identificador**|CSU03|
 |-|-|
