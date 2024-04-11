@@ -104,4 +104,4 @@ sua operação.
 
 ## 1.4 Protótipos
 ### 1.4.1 Tela principal
-![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/3464e239-d351-4ed6-a3c4-29e3e36ba711)
+![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/659ced13-fda8-4c92-82d4-8a2b83e301fa)
