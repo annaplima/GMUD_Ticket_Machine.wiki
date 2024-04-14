@@ -102,6 +102,14 @@ sua operação.
 |-|3. O Sistema zera o valor do saldo.|
 |-|3. O sistema informa o saldo atual. Caso de Uso é encerrado|
 
+|**Fluxo de Exceção 1: 3a. O saldo da máquina é insuficiente para emissão do troco**||
+|-|-|
+|**Ações do Ator**|**Ações do Sistema**|
+|-|1. O Sistema informa que a máquina não tem saldo o suficiente para dar troco|
+|-|2. Volta ao passo 1 do Fluxo Principal.|
+
+
+
 ## 1.4 Protótipos
 ### 1.4.1 Tela principal
 ![image](https://github.com/annaplima/GMUD_Ticket_Machine/assets/131685750/659ced13-fda8-4c92-82d4-8a2b83e301fa)
